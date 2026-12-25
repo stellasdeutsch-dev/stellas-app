@@ -2,4 +2,4 @@
 :HL["/stellas-app/_next/static/chunks/3a2zd01v3jnfb.css","style"]
 :HC["/",""]
 1:[["children",{"s":"__PAGE__","h":160}]]
-0:{"b":"ZiDa2PzigMk55i3k8NzfR","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"lW5wb5ozIl9EPukd86oFd","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
